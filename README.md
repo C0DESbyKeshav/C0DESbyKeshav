@@ -15,8 +15,16 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=C0DESbyKeshav&theme=transparent&hide_border=true&include_all_commits=true&count_private=true" height="170" />
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=C0DESbyKeshav&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&layout=compact" height="170" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/stats-light.svg" />
+    <img alt="Keshav's GitHub Stats" src="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/stats-dark.svg" height="170" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/top-langs-light.svg" />
+    <img alt="Most Used Languages" src="https://raw.githubusercontent.com/C0DESbyKeshav/C0DESbyKeshav/stats-output/top-langs-dark.svg" height="170" />
+  </picture>
 </p>
 
 ###
